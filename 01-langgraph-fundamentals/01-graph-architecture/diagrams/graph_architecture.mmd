@@ -1,0 +1,31 @@
+flowchart LR
+    subgraph Graph["StateGraph Definition (Blueprint)"]
+        START(("START"))
+        A["Node A: Prepare"]
+        B["Node B: Process"]
+        C["Node C: Format"]
+        END(("END"))
+
+        START --> A
+        A --> B
+        B --> C
+        C --> END
+    end
+
+    subgraph Runtime["Pregel BSP Super-Step Runtime"]
+        direction TB
+        Plan["1. Plan<br/>Select nodes whose trigger<br/>channels updated"]
+        Exec["2. Execute<br/>Run active nodes in parallel<br/>on frozen state snapshot"]
+        Update["3. Update<br/>Apply returned deltas via<br/>channel reducers"]
+        Chk["Checkpoint<br/>(Optional InMemorySaver / DB)"]
+
+        Plan --> Exec --> Update --> Chk
+        Chk -. "More active nodes?" .-> Plan
+    end
+
+    subgraph State["Typed State Channels"]
+        S[("Channel Store (S)")]
+        R["Reducers (R)<br/>LastValue / BinaryOperatorAggregate"]
+        Update --> R --> S
+        S -. "Read-only snapshot" .-> Exec
+    end

@@ -1,0 +1,118 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mastering-langgraph"
+version = "0.2.0"
+description = "A structured, beginner-to-production learning repository for Mastering LangGraph, stateful AI workflows, and multi-agent systems."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+    { name = "Swapnil Sanjay Patil", email = "swapnil3104@users.noreply.github.com" },
+]
+keywords = [
+    "langgraph",
+    "langchain",
+    "langsmith",
+    "ai-agents",
+    "multi-agent",
+    "rag",
+    "mcp",
+    "llm",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "langgraph>=1.0.0",
+    "langchain>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.7.0",
+    "grandalf>=0.8",
+]
+
+[project.optional-dependencies]
+# LLM provider integrations (install only what you use)
+openai = ["langchain-openai>=0.3.0"]
+anthropic = ["langchain-anthropic>=0.3.0"]
+google = ["langchain-google-genai>=2.0.0"]
+ollama = ["langchain-ollama>=0.2.0"]
+providers = [
+    "langchain-openai>=0.3.0",
+    "langchain-anthropic>=0.3.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-ollama>=0.2.0",
+]
+
+# Persistence & memory backends
+sqlite = ["langgraph-checkpoint-sqlite>=2.0.0"]
+postgres = [
+    "langgraph-checkpoint-postgres>=2.0.0",
+    "psycopg[binary,pool]>=3.2.0",
+]
+
+# Tools, RAG & MCP integrations
+rag = [
+    "langchain-text-splitters>=0.3.0",
+    "chromadb>=0.5.0",
+]
+mcp = [
+    "langchain-mcp-adapters>=0.1.0",
+    "mcp>=1.0.0",
+]
+
+# Local server / Studio & observability
+server = ["langgraph-cli[inmem]>=0.1.0"]
+observability = ["langsmith>=0.3.0"]
+
+# Development & testing tools
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+    "ruff>=0.8.0",
+    "mypy>=1.13.0",
+    "ipykernel>=6.29.0",
+    "httpx>=0.27.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/swapnil3104/Mastering-LangGraph"
+Repository = "https://github.com/swapnil3104/Mastering-LangGraph"
+Issues = "https://github.com/swapnil3104/Mastering-LangGraph/issues"
+Documentation = "https://docs.langchain.com"
+
+[tool.hatch.build.targets.wheel]
+# Learning repository (documentation & examples) — adjust if adding a src/ package
+bypass-selection = true
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "-ra -q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = [".venv", ".git", "__pycache__", "assets"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
