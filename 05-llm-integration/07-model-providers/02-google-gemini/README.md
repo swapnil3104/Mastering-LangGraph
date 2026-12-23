@@ -30,7 +30,6 @@ Google Gemini models (integrated via `langchain-google-genai` and `init_chat_mod
 
 1. Read [notes.md](./notes.md).
 2. Run [code/01_google_gemini.py](./code/01_google_gemini.py).
-3. Complete `exercises/` *(omitted in current layout)*, then continue to [03 — Ollama](../03-ollama/README.md).
 
 ## Running the Example
 

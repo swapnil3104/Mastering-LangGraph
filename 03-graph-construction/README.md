@@ -60,7 +60,7 @@ flowchart LR
 
 ## 🧪 Exercises & Expected Outcomes
 
-Each lesson includes tiered **Beginner**, **Intermediate**, and **Advanced** exercises inside its `exercises/README.md`. Completing all four sets gives you:
+Each lesson suggests tiered **Beginner**, **Intermediate**, and **Advanced** extensions — try extending the examples to build:
 
 - A configurable, type-safe math/pipeline graph factory with input/output schema boundaries.
 - A multi-branch parallel document analyzer using reducer-safe aggregation and barrier synchronization.

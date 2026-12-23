@@ -79,7 +79,7 @@ python 00-foundations/04-first-langgraph-program/code/01_hello_langgraph.py
 
 ## 🏋️ Exercises Overview & Expected Outcomes
 
-The exercises in `exercises/` *(omitted in current layout)* progress from small tweaks to multi-branch stateful graphs:
+Suggested practice extensions progress from small tweaks to multi-branch stateful graphs:
 
 - **Beginner:** Run the starter script with your own name and export the Mermaid topology via `draw_mermaid()`.
 - **Intermediate:** Add a `language` field (`"en"`, `"es"`, `"hi"`) to `GreetingState` and implement conditional routing with `path_map`.

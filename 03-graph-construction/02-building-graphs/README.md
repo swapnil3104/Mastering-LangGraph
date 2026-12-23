@@ -37,7 +37,6 @@ Compose deterministic linear pipelines (`add_edge`, `add_sequence`) and parallel
 1. Read [notes.md](./notes.md) focusing on how Pregel schedules super-steps for linear vs. diamond topologies.
 2. Run `01_linear_and_diamond_graph.py` and verify the merged `Report -> chars=26, words=4` output.
 3. Experiment by temporarily removing `Annotated[..., operator.add]` on `metrics` to observe `InvalidUpdateError` firsthand.
-4. Complete the exercises in `exercises/` *(omitted in current layout)* to add a third parallel branch and build a multi-stage diamond pipeline.
 
 ## ▶️ Run Commands
 

@@ -36,7 +36,6 @@ Execute compiled LangGraph workflows across synchronous, asynchronous, parallel 
 
 1. Read [notes.md](./notes.md) to build a clear mental model of when to choose each execution method and stream mode.
 2. Run `01_invocation_modes.py` and compare the exact shape of outputs emitted by `updates` vs. `values`.
-3. Complete the exercises in `exercises/` *(omitted in current layout)* to practice `max_concurrency`, multi-mode streaming, and `astream` + custom stream events.
 4. Check [references.md](./references.md) for current `get_stream_writer()` and `stream_mode` documentation.
 
 ## ▶️ Run Commands

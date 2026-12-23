@@ -30,7 +30,6 @@ Ollama lets you run open-weights models (Llama, Qwen, Mistral, Gemma, DeepSeek, 
 
 1. Read [notes.md](./notes.md).
 2. Run [code/01_ollama.py](./code/01_ollama.py).
-3. Complete `exercises/` *(omitted in current layout)*, then advance to [08 — Error Handling](../../08-error-handling/README.md).
 
 ## Running the Example
 

@@ -23,7 +23,7 @@
 | **Phase 2: AI & Agent Engineering** | `05` – `09` | Intermediate | Connect LLMs, tools, MCP, memory, persistence & HITL |
 | **Phase 3: Advanced & Multi-Agent** | `10` – `12` | Advanced | Architect multi-agent teams, Agentic RAG & subgraphs |
 | **Phase 4: Production & Deployment** | `13` – `14` | Production | Deploy, stream, test, trace & evaluate in LangSmith |
-| **Phase 5: Mastery & Portfolio** | `15` – `17` | Capstone | Ship real-world projects, pass interviews & reference fast |
+| **Phase 5: Mastery & Portfolio** | `15` – `17` | Capstone | Ship 10 real-world projects, pass interviews & reference fast |
 
 ---
 
@@ -32,7 +32,7 @@
 ```mermaid
 flowchart TB
     subgraph P1["Phase 1: Foundations & Graphs"]
-        M00["00 Foundations (Live!)"] --> M01["01 Fundamentals"]
+        M00["00 Foundations"] --> M01["01 Fundamentals"]
         M01 --> M02["02 State Management"]
         M02 --> M03["03 Graph Construction"]
         M03 --> M04["04 Workflows & Control Flow"]
@@ -68,26 +68,26 @@ flowchart TB
 
 ## 📊 3. Complete 18-Module Curriculum Matrix
 
-| Module | Folder | Level | Status | Est. Time |
-| :---: | :--- | :---: | :---: | :---: |
-| `00` | [00-foundations](../00-foundations/README.md) | Beginner | ✅ **Live (14 notes)** | 6–8 hrs |
-| `01` | [01-langgraph-fundamentals](../01-langgraph-fundamentals/README.md) | Beginner | 📐 Blueprint | 4–6 hrs |
-| `02` | [02-state-management](../02-state-management/README.md) | Beginner+ | 📐 Blueprint | 5–7 hrs |
-| `03` | [03-graph-construction](../03-graph-construction/README.md) | Beginner+ | 📐 Blueprint | 5–7 hrs |
-| `04` | [04-workflows-and-control-flow](../04-workflows-and-control-flow/README.md) | Intermediate | 📐 Blueprint | 6–8 hrs |
-| `05` | [05-llm-integration](../05-llm-integration/README.md) | Intermediate | 📐 Blueprint | 4–6 hrs |
-| `06` | [06-tools-and-tool-calling](../06-tools-and-tool-calling/README.md) | Intermediate | 📐 Blueprint | 6–8 hrs |
-| `07` | [07-building-ai-agents](../07-building-ai-agents/README.md) | Intermediate | 📐 Blueprint | 6–10 hrs |
-| `08` | [08-memory-and-persistence](../08-memory-and-persistence/README.md) | Intermediate+ | 📐 Blueprint | 6–8 hrs |
-| `09` | [09-human-in-the-loop](../09-human-in-the-loop/README.md) | Intermediate+ | 📐 Blueprint | 5–7 hrs |
-| `10` | [10-multi-agent-systems](../10-multi-agent-systems/README.md) | Advanced | 📐 Blueprint | 8–12 hrs |
-| `11` | [11-rag-with-langgraph](../11-rag-with-langgraph/README.md) | Advanced | 📐 Blueprint | 8–10 hrs |
-| `12` | [12-advanced-langgraph](../12-advanced-langgraph/README.md) | Advanced | 📐 Blueprint | 8–10 hrs |
-| `13` | [13-langgraph-deployment](../13-langgraph-deployment/README.md) | Production | 📐 Blueprint | 6–8 hrs |
-| `14` | [14-testing-and-observability](../14-testing-and-observability/README.md) | Production | 📐 Blueprint | 6–8 hrs |
-| `15` | [15-real-world-projects](../15-real-world-projects/README.md) | Capstone | 📐 Blueprint | 15–30 hrs |
-| `16` | [16-practice-and-assessments](../16-practice-and-assessments/README.md) | All Levels | 📐 Blueprint | Ongoing |
-| `17` | [17-reference-and-cheatsheets](../17-reference-and-cheatsheets/README.md) | All Levels | 📐 Blueprint | Quick Lookup |
+| Module | Folder | Level | Status | Notes / Code | Est. Time |
+| :---: | :--- | :---: | :---: | :---: | :---: |
+| `00` | [00-foundations](../00-foundations/README.md) | Beginner | ✅ Complete | 4 notes • 13 deep-dives • 4 `.py` | 6–8 hrs |
+| `01` | [01-langgraph-fundamentals](../01-langgraph-fundamentals/README.md) | Beginner | ✅ Complete | 5 notes • 8 `.py` | 4–6 hrs |
+| `02` | [02-state-management](../02-state-management/README.md) | Beginner+ | ✅ Complete | 6 notes • 10 `.py` | 5–7 hrs |
+| `03` | [03-graph-construction](../03-graph-construction/README.md) | Beginner+ | ✅ Complete | 4 notes • 4 `.py` | 5–7 hrs |
+| `04` | [04-workflows-and-control-flow](../04-workflows-and-control-flow/README.md) | Intermediate | ✅ Complete | 10 notes • 10 `.py` | 6–8 hrs |
+| `05` | [05-llm-integration](../05-llm-integration/README.md) | Intermediate | ✅ Complete | 11 notes • 11 `.py` | 4–6 hrs |
+| `06` | [06-tools-and-tool-calling](../06-tools-and-tool-calling/README.md) | Intermediate | ✅ Complete | 8 notes • 8 `.py` | 6–8 hrs |
+| `07` | [07-building-ai-agents](../07-building-ai-agents/README.md) | Intermediate | ✅ Complete | 10 notes • 10 `.py` | 6–10 hrs |
+| `08` | [08-memory-and-persistence](../08-memory-and-persistence/README.md) | Intermediate+ | ✅ Complete | 8 notes • 8 `.py` | 6–8 hrs |
+| `09` | [09-human-in-the-loop](../09-human-in-the-loop/README.md) | Intermediate+ | ✅ Complete | 7 notes • 7 `.py` | 5–7 hrs |
+| `10` | [10-multi-agent-systems](../10-multi-agent-systems/README.md) | Advanced | ✅ Complete | 10 notes • 10 `.py` | 8–12 hrs |
+| `11` | [11-rag-with-langgraph](../11-rag-with-langgraph/README.md) | Advanced | ✅ Complete | 11 notes • 11 `.py` | 8–10 hrs |
+| `12` | [12-advanced-langgraph](../12-advanced-langgraph/README.md) | Advanced | ✅ Complete | 13 notes • 13 `.py` | 8–10 hrs |
+| `13` | [13-langgraph-deployment](../13-langgraph-deployment/README.md) | Production | ✅ Complete | 8 notes • 8 `.py` | 6–8 hrs |
+| `14` | [14-testing-and-observability](../14-testing-and-observability/README.md) | Production | ✅ Complete | 9 notes • 9 `.py` | 6–8 hrs |
+| `15` | [15-real-world-projects](../15-real-world-projects/README.md) | Capstone | ✅ Complete | 10 notes • 10 `.py` | 15–30 hrs |
+| `16` | [16-practice-and-assessments](../16-practice-and-assessments/README.md) | All Levels | ✅ Complete | 6 notes • 6 `.py` | Ongoing |
+| `17` | [17-reference-and-cheatsheets](../17-reference-and-cheatsheets/README.md) | All Levels | ✅ Complete | 8 reference guides | Quick Lookup |
 
 ---
 
@@ -115,3 +115,4 @@ flowchart TB
 - [LangChain / LangGraph Docs Portal](https://docs.langchain.com)
 - [LangGraph Python Overview](https://docs.langchain.com/oss/python/langgraph/overview)
 - [LangSmith Docs](https://docs.langchain.com/langsmith/home)
+- [LangChain Academy](https://academy.langchain.com/)

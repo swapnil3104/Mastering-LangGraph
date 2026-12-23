@@ -30,7 +30,6 @@ OpenAI models are widely used in LangGraph workflows for reliable tool calling, 
 
 1. Read [notes.md](./notes.md).
 2. Run [code/01_openai.py](./code/01_openai.py).
-3. Complete `exercises/` *(omitted in current layout)*, then continue to [02 — Google Gemini](../02-google-gemini/README.md).
 
 ## Running the Example
 

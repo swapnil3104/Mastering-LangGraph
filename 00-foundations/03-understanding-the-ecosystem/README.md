@@ -83,7 +83,7 @@ No LLM API key is required. Optionally set `LANGSMITH_TRACING=true` and `LANGSMI
 
 ## 🏋️ Exercises Overview & Expected Outcomes
 
-The exercises in `exercises/` *(omitted in current layout)* progress across three levels:
+Suggested practice extensions progress across three levels:
 
 - **Beginner:** Classify real engineering requirements into LangChain, LangGraph, or LangSmith and sketch an integrated customer-support diagram in Mermaid.
 - **Intermediate:** Extend `code/01_ecosystem_workflow.py` with a retry/clarification branch for ambiguous queries and add a multi-turn thread isolation check (`thread_id` A vs B).

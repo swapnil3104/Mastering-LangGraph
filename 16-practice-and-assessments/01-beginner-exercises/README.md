@@ -35,7 +35,6 @@ Build core muscle memory with `StateGraph`, `TypedDict` state schemas, pure node
 ## Practical Learning Sequence
 
 1. Read the strategy and common-mistakes sections in [notes.md](./notes.md).
-2. Attempt each prompt in `exercises/` *(omitted in current layout)* before inspecting the code.
 3. Run and compare with [code/01_beginner_solutions.py](./code/01_beginner_solutions.py).
 4. Print the Mermaid diagram of your graph and verify there are no dead ends.
 

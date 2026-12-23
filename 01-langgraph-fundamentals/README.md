@@ -65,7 +65,7 @@ By completing this module, you will be able to:
 
 ## Exercises & Expected Outcomes
 
-Each lesson includes Beginner, Intermediate, and Advanced hands-on exercises inside its `exercises/README.md`:
+Each lesson suggests Beginner, Intermediate, and Advanced practice extensions — suggested practice progression:
 
 - **01-graph-architecture:** Extend a linear pipeline, compare programmatic Mermaid output against a hand-authored diagram, and build a multi-schema (`input_schema`/`output_schema`) graph.
 - **02-nodes:** Inject `RunnableConfig` flags, implement async I/O nodes, and combine `Runtime[Context]` injection with `RetryPolicy`.

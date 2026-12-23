@@ -48,7 +48,6 @@ Production LangGraph systems rarely stay locked to a single LLM vendor forever. 
 1. Read [notes.md](./notes.md) for the cross-provider comparison and adapter pattern.
 2. Run [code/01_model_providers.py](./code/01_model_providers.py).
 3. Explore each provider subfolder: [01-openai/](./01-openai/README.md), [02-google-gemini/](./02-google-gemini/README.md), and [03-ollama/](./03-ollama/README.md).
-4. Complete the exercises in `exercises/` *(omitted in current layout)*, then advance to [08 — Error Handling](../08-error-handling/README.md).
 
 ## Running the Example
 

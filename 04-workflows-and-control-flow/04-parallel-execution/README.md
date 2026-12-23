@@ -41,7 +41,6 @@ When multiple analysis, retrieval, or validation tasks do not depend on one anot
 
 1. Read [notes.md](./notes.md) carefully—especially **How It Works Internally** and **State Reducers**.
 2. Run [code/01_parallel_execution.py](./code/01_parallel_execution.py) and observe how four independent checks converge into a single `aggregate_report` node.
-3. Complete the exercises in `exercises/` *(omitted in current layout)*, including intentionally triggering and fixing `InvalidUpdateError`.
 4. Proceed to [05 — Branching and Merging](../05-branching-and-merging/README.md) for diamond topologies and uneven branch depths.
 
 ## Running the Example

@@ -81,7 +81,7 @@ python 00-foundations/01-introduction-to-langgraph/code/01_langgraph_introductio
 
 ## 🏋️ Exercises Overview & Expected Outcomes
 
-The exercises in `exercises/` *(omitted in current layout)* progress across three levels:
+Suggested practice extensions progress across three levels:
 
 - **Beginner:** Identify cyclic-graph use cases and extend the starter graph with a third `finalize` node.
 - **Intermediate:** Add conditional branching (`route_by_length`) and visualize the compiled topology with `draw_mermaid()`.

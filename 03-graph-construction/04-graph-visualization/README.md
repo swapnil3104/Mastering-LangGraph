@@ -39,7 +39,6 @@ Inspect, debug, and export compiled LangGraph topologies into portable Mermaid f
 1. Read [notes.md](./notes.md) to compare Mermaid, PNG, and ASCII output modes and understand how `xray` expands subgraphs.
 2. Run `01_visualize_graph.py` and compare the printed Mermaid output against [diagrams/sample_workflow.mmd](./diagrams/sample_workflow.mmd).
 3. Install `grandalf` (optional) and re-run to inspect the terminal ASCII rendering.
-4. Complete the exercises in `exercises/` *(omitted in current layout)* to export `.mmd` files, inspect conditional/subgraph nodes, and add a CI topology check.
 
 ## ▶️ Run Commands
 

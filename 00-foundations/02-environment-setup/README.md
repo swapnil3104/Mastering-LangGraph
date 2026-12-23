@@ -82,7 +82,7 @@ When everything is configured properly, the script exits with code `0` and print
 
 ## 🏋️ Exercises Overview & Expected Outcomes
 
-The exercises in `exercises/` *(omitted in current layout)* cover:
+Suggested hands-on checks cover:
 
 - **Beginner:** Execute the verification script inside `.venv`, confirm exit code `0`, and verify `.env` is ignored by Git.
 - **Intermediate:** Extend the verification script to check for `ruff`, `langgraph-checkpoint-sqlite`, or optional `LANGSMITH_TRACING` flags and test graceful failure reporting.

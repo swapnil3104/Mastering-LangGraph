@@ -1,6 +1,6 @@
 # 🤝 Contributing to Mastering LangGraph
 
-Thank you for your interest in contributing to **Mastering LangGraph**! Because this repository is actively under development and updated daily, clear contributions—notes, diagrams, runnable examples, typo fixes, tests, and real-world projects—are warmly welcomed.
+Thank you for your interest in contributing to **Mastering LangGraph**! Clear contributions—notes, diagrams, runnable examples, typo fixes, tests, and real-world projects—are warmly welcomed.
 
 ---
 
@@ -21,9 +21,9 @@ Thank you for your interest in contributing to **Mastering LangGraph**! Because 
 | :--- | :--- |
 | **Documentation & Notes** | Fix typos, clarify explanations, add tables, expand interview Q&As |
 | **Diagrams & Visuals** | Add Mermaid flowcharts, sequence diagrams, or SVG/PNG assets under `assets/` |
-| **Code Examples** | Add runnable Python `3.11+` snippets using modern LangGraph APIs |
+| **Code Examples** | Add runnable Python `3.11+` snippets using current `langgraph >= 1.0.0` APIs |
 | **Unit / Integration Tests** | Add deterministic tests in `tests/unit/` or `tests/integration/` (no paid API calls!) |
-| **Projects & Exercises** | Propose capstone projects in `15-real-world-projects/` or quizzes in `16-practice-and-assessments/` |
+| **Projects & Assessments** | Propose capstone projects in `15-real-world-projects/` or quizzes in `16-practice-and-assessments/` |
 | **Issue Reports** | Report outdated API syntax, broken links, or request new topics |
 
 ---
@@ -62,15 +62,14 @@ pytest
 
 Every learning note in this repository follows a consistent structure:
 
-1. **Title with Emoji:** `# <emoji> Topic Title`
-2. **Table of Contents:** Clickable anchors + numbered sections
+1. **Title & Metadata:** Clear `#` heading identifying module, lesson, and runtime target
+2. **Structured Explanations:** Definition, motivation, core terminology, and internal execution model
 3. **Visuals:** Use ` ```mermaid ` diagrams (quote labels containing parentheses/brackets)
 4. **Structured Comparisons:** Prefer Markdown tables for differences, matrices, and summaries
-5. **Formulas:** Use `$$ ... $$` display blocks with clear `#` headings where math adds intuition
-6. **Practicality:** Include modern syntax-highlighted code blocks, best practices, common mistakes, and interview Q&As
-7. **Closing Sections:** End with **Quick Revision** and **Official Documentation & References**
+5. **Practicality:** Include modern `langgraph >= 1.0.0` code blocks, best practices, common mistakes, and interview Q&As
+6. **Closing Sections:** End with **Key Takeaways**, **Interview Questions & Answers**, and **Official Documentation & References**
 
-> ⚠️ **Avoid outdated LangChain/LangGraph patterns** (e.g., legacy `LLMChain`, `AgentExecutor`, or deprecated imports). Reference [docs.langchain.com](https://docs.langchain.com).
+> ⚠️ **Avoid outdated LangChain/LangGraph patterns** (e.g., `langgraph.prebuilt.create_react_agent`, `config_schema`, `MessageGraph`, or legacy `LLMChain`/`AgentExecutor`). Reference [docs.langchain.com](https://docs.langchain.com).
 
 ---
 
@@ -106,4 +105,4 @@ We follow **Conventional Commits**:
 - [ ] `pytest` and `ruff check .` pass locally (if Python files were modified).
 - [ ] `CHANGELOG.md` updated for notable additions (optional for minor typo fixes).
 
-Thank you for helping make **Mastering LangGraph** better every day! 🚀
+Thank you for helping improve **Mastering LangGraph**! 🚀

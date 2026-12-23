@@ -57,7 +57,7 @@ python 04-workflows-and-control-flow/01-sequential-workflows/code/01_sequential_
 
 ## Exercises Overview & Expected Outcomes
 
-The exercises in `exercises/` *(omitted in current layout)* guide you from adding a new sequential stage (Beginner), to separating public vs private schemas with streaming step traces (Intermediate), to building a resilient multi-stage data-sanitization pipeline with structured audit logs and validation invariants (Advanced).
+Try extending the code to progress from adding a new sequential stage (Beginner), to separating public vs private schemas with streaming step traces (Intermediate), to building a resilient multi-stage data-sanitization pipeline with structured audit logs and validation invariants (Advanced).
 
 ## Official Documentation Links
 

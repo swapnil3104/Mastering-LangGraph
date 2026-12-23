@@ -79,7 +79,7 @@ $$
 
 ## Exercises & Expected Outcomes
 
-Every subtopic includes a tiered `exercises/README.md` with **Beginner**, **Intermediate**, and **Advanced** challenges:
+Try extending each subtopic's code with **Beginner**, **Intermediate**, and **Advanced** challenges:
 
 - **01 — Understanding State:** Extend `OrderState`, add input validation nodes, and build a multi-step checkout pipeline with clean serializable state.
 - **02 — State Schema:** Work with `NotRequired`/`total=False`, Pydantic `@field_validator`, and `dataclass` default factories.

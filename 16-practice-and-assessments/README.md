@@ -29,12 +29,12 @@ flowchart LR
 
 | # | Track | Focus | Level | Key Files |
 | :---: | :--- | :--- | :---: | :--- |
-| 1 | practice prompts *(see notes & code)* | `StateGraph`, nodes, static/conditional edges, basic reducers | Beginner | `notes.md`, `code/01_beginner_solutions.py`, `exercises/README.md` |
-| 2 | practice prompts *(see notes & code)* | Cycles, fan-out/fan-in, `Command`, `Send`, checkpointing | Intermediate | `notes.md`, `code/01_intermediate_solutions.py`, `exercises/README.md` |
-| 3 | practice prompts *(see notes & code)* | Subgraphs, HITL `interrupt()`, time travel, durable execution | Advanced | `notes.md`, `code/01_advanced_solutions.py`, `exercises/README.md` |
-| 4 | [04-coding-challenges](./04-coding-challenges/README.md) | Timed end-to-end engineering challenges & debugging labs | Intermediate → Senior | `notes.md`, `code/01_coding_challenge_solutions.py`, `exercises/README.md` |
-| 5 | [05-quizzes](./05-quizzes/README.md) | Multiple-choice & scenario quizzes with answer keys | All Levels | `notes.md`, `code/01_quiz_runner.py`, `exercises/README.md` |
-| 6 | [06-interview-questions](./06-interview-questions/README.md) | Structured LangGraph & Agentic AI interview Q&A bank | All Levels | `notes.md`, `code/01_interview_patterns_demo.py`, `exercises/README.md` |
+| 1 | [01-beginner-exercises](./01-beginner-exercises/README.md) | `StateGraph`, nodes, static/conditional edges, basic reducers | Beginner | `notes.md`, `code/01_beginner_solutions.py` |
+| 2 | [02-intermediate-exercises](./02-intermediate-exercises/README.md) | Cycles, fan-out/fan-in, `Command`, `Send`, checkpointing | Intermediate | `notes.md`, `code/01_intermediate_solutions.py` |
+| 3 | [03-advanced-exercises](./03-advanced-exercises/README.md) | Subgraphs, HITL `interrupt()`, time travel, durable execution | Advanced | `notes.md`, `code/01_advanced_solutions.py` |
+| 4 | [04-coding-challenges](./04-coding-challenges/README.md) | Timed end-to-end engineering challenges & debugging labs | Intermediate → Senior | `notes.md`, `code/01_coding_challenge_solutions.py` |
+| 5 | [05-quizzes](./05-quizzes/README.md) | Multiple-choice & scenario quizzes with answer keys | All Levels | `notes.md`, `code/01_quiz_runner.py` |
+| 6 | [06-interview-questions](./06-interview-questions/README.md) | Structured LangGraph & Agentic AI interview Q&A bank | All Levels | `notes.md`, `code/01_interview_patterns_demo.py` |
 
 ## Recommended Study Sequence
 

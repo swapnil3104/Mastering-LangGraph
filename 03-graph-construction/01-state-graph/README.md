@@ -35,7 +35,6 @@ Instantiate, configure, and compile `StateGraph` builders cleanly—using fluent
 
 1. Read [notes.md](./notes.md) focusing on the builder lifecycle, `compile()` validation rules, and factory patterns.
 2. Run `01_state_graph_builder.py` and trace how `{"value": 2}` transforms through `add_five` and `multiply_three`.
-3. Complete the exercises in `exercises/` *(omitted in current layout)* to add nodes, build a configurable graph factory, and enforce input/output schemas.
 4. Review [references.md](./references.md) to check `context_schema` and other LangGraph 1.0+ API conventions.
 
 ## ▶️ Run Commands
